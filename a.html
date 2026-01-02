@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sam's Portfolio</title>
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
+
+    <!-- jQuery first, then Bootstrap JS -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"></script>
+
+    <style>
+        body {
+            position: relative;
+        }
+
+        p {
+            font-size: 18px;
+        }
+
+        #about {
+            padding-top: 50px;
+            height: 500px;
+            color: white;
+            background-color: orange;
+        }
+
+        #projects {
+            padding-top: 50px;
+            height: 500px;
+            color: green;
+            background-color: white;
+        }
+
+        #contact {
+            padding-top: 50px;
+            height: 500px;
+            color: white;
+            background-color: teal;
+        }
+    </style>
+</head>
+
+<body data-spy="scroll" data-target=".navbar" data-offset="50">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-inverse navbar-fixed-top">
+        <div class="container-fluid">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <a class="navbar-brand" href="#">Sam's Portfolio</a>
+            </div>
+            <div class="collapse navbar-collapse" id="myNavbar">
+                <ul class="nav navbar-nav">
+                    <li class="active"><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sections -->
+    <div id="about" class="container-fluid">
+        <h1>About Me</h1>
+        <h3>Sam</h3>
+        <h5>I am a budding web developer passionate about creating clean, responsive websites using HTML, CSS, and
+            Bootstrap.</h5>
+        <p>Scroll this section to learn more about me.</p>
+    </div>
+
+    <div id="projects" class="container-fluid">
+        <h1>Projects</h1>
+        <h3>My Work</h3>
+        <h5>Here are some of my projects: Portfolio website, Coffee Shop site, and Blog layout.</h5>
+        <p>Scroll this section to see my work.</p>
+    </div>
+
+    <div id="contact" class="container-fluid">
+        <h1>Contact</h1>
+        <h3>Get in Touch</h3>
+        <h5>Email: sam@example.com | Phone: +91 9876543210</h5>
+        <p>Scroll this section to connect with me.</p>
+    </div>
+
+</body>
+
+</html>
